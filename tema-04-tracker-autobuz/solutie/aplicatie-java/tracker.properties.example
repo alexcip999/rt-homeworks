@@ -1,0 +1,11 @@
+# Copiați acest fișier în tracker.properties (ignorat de git) și completați datele
+# primite la laborator. Variabilele de mediu au prioritate față de fișier:
+#   CTP_API_KEY, RABBIT_USER, RABBIT_PASS, TRACKER_DEVICE
+
+api.key=
+rabbit.user=
+rabbit.pass=
+
+# Opțional: ID-ul plăcii (esp32-xxxxxx, afișat pe Serial la pornire).
+# Gol: aplicația folosește placa care și-a publicat cel mai recent statusul.
+device.id=
